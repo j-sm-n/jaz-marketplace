@@ -1,6 +1,6 @@
 {
-  "name": "egravert-marketplace",
-  "owner": {"name": "Eric Gravert"},
+  "name": "jaz-marketplace",
+  "owner": {"name": "Jaz Workman"},
   "plugins": [
     {
       "name": "go-hexagonal",
