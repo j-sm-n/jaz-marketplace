@@ -1,12 +1,7 @@
 {
-  "name": "egravert-marketplace",
-  "owner": {"name": "Eric Gravert"},
+  "name": "jaz-marketplace",
+  "owner": {"name": "Jaz Workman"},
   "plugins": [
-    {
-      "name": "fossil-scm",
-      "source": "./fossil-scm",
-      "description": "Comprehensive Fossil SCM command reference and workflow guidance. Use this skill when the user runs fossil commands, works with Fossil repositories, asks about fossil commit, branch, merge, sync, stash, timeline, or ticketing workflows, or needs help with Fossil vs Git differences."
-    },
     {
       "name": "go-hexagonal",
       "source": "./go-hexagonal",
